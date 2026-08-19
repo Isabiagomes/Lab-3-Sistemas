@@ -1,4 +1,4 @@
-# 📚 UFMG LaTeX Template
+# Laboratório de Sistemas III
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![LaTeX](https://img.shields.io/badge/LaTeX-Template-green.svg)](https://www.latex-project.org/)
